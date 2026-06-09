@@ -1,0 +1,152 @@
+[
+  {
+    "file": "invoice.txt",
+    "classification": {
+      "label": "invoice",
+      "confidence": 0.99,
+      "all_predictions": [
+        [
+          "invoice",
+          1.0
+        ],
+        [
+          "business report",
+          1.0
+        ],
+        [
+          "research paper",
+          0.0
+        ]
+      ]
+    },
+    "output": {
+      "document_type": "invoice",
+      "extracted_fields": {
+        "vendor_name": [
+          "Acme Corp\nInvoice Number",
+          "INV-045\nDate",
+          "Bill",
+          "Contoso Ltd",
+          "Total Amount",
+          "Line Items",
+          "Widgets",
+          "Service Fee",
+          "Thank"
+        ],
+        "invoice_date": [
+          "03/15/2023"
+        ],
+        "total_amount": [
+          "$1,245.00",
+          "$1,000.00",
+          "$245.00"
+        ],
+        "line_items": []
+      }
+    }
+  },
+  {
+    "file": "resume.txt",
+    "classification": {
+      "label": "general",
+      "confidence": 0.35,
+      "all_predictions": []
+    },
+    "output": {
+      "document_type": "general",
+      "extracted_fields": {
+        "key_entities": {
+          "PERSON": [
+            "John Doe",
+            "Software Engineer",
+            "Machine Learning",
+            "Flask\nEducation",
+            "Computer Science"
+          ],
+          "ORG": [
+            "John Doe\nEmail",
+            "Phone",
+            "Experience",
+            "Software Engineer",
+            "ExampleSoft",
+            "Skills",
+            "Python",
+            "Machine Learning",
+            "NLP",
+            "Flask\nEducation",
+            "Computer Science"
+          ],
+          "EMAIL": [
+            "john.doe@example.com"
+          ],
+          "PHONE": [
+            "555) 123-4567",
+            "2019-2023",
+            "(555) 123-4567"
+          ],
+          "TECH": [
+            "Machine Learning",
+            "NLP"
+          ]
+        },
+        "summary": "John Doe\nEmail: john.doe@example.com\nPhone: (555) 123-4567\n\nExperience\n- Software Engineer at ExampleSoft (2019-2023)\n\nSkills: Python, Machine Learning, NLP, Flask\nEducation: B.Sc. Computer Science"
+      }
+    }
+  },
+  {
+    "file": "whitepaper.txt",
+    "classification": {
+      "label": "whitepaper",
+      "confidence": 0.6818181818181819,
+      "all_predictions": [
+        [
+          "research paper",
+          1.0
+        ],
+        [
+          "whitepaper",
+          0.0
+        ],
+        [
+          "technical report",
+          0.0
+        ]
+      ]
+    },
+    "output": {
+      "document_type": "whitepaper",
+      "extracted_fields": {
+        "title": "Title: Towards Efficient LLMs\nAuthors: Alice Smith, Bob Lee\n\nAbstract\nThis paper discusses training ",
+        "authors": [
+          "Towards Efficient",
+          "Alice Smith",
+          "Bob Lee",
+          "Abstract\nThis",
+          "Methodology\nWe",
+          "Results\nOur"
+        ],
+        "organizations": [
+          "Title",
+          "Towards Efficient LLMs\nAuthors",
+          "Alice Smith",
+          "Bob Lee\n\nAbstract\nThis",
+          "LLMs",
+          "Methodology",
+          "Results\nOur",
+          "References",
+          "Some"
+        ],
+        "publication_date": [],
+        "technologies": [
+          "Transformer"
+        ],
+        "key_sections": {
+          "abstract": "",
+          "methodology": "We use transformer-based architectures and distillation. ",
+          "key_findings": ""
+        },
+        "reference_count": 1
+      }
+    }
+  }
+]
